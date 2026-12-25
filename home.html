@@ -6,7 +6,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="theme-color" content="#000000">
-    <title>Home</title>
+    <title>Passcode</title>
     <script>(function(){var ua=navigator.userAgent,h=document.documentElement;var ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);var android=/Android/i.test(ua);if(ios)h.classList.add("is-mobile","is-ios");else if(android)h.classList.add("is-mobile","is-android");})();</script>
     <link rel="manifest" href="manifest.json">
     <link href="style.css" rel="stylesheet" type="text/css">
@@ -29,17 +29,16 @@
 
 				<div class="dash left bottom"></div>
 			</div>
-      
-			<div class="iphone home" id="iphone">
+
+			<div class="iphone passcode" id="iphone">
 				<div class="dash top"></div>
 
-				<div class="inner" id="inner">
+				<div class="inner passcode" id="inner">
 					<div class="top">
-						<div class="left">
-							<p class="time">9:41</p>
-						</div>
-						<div class="center">	
-							<div class="mic">
+						<div class="left"></div>
+
+						<div class="center" id="center">	
+							<div class="mic" id="mic">
 							</div>
 
 							<div class="cam">
@@ -55,149 +54,85 @@
 						</div>
 					</div>
 
-
 					<div class="content">
-						<div class="icons">
-							<div class="appContainer">
-								<img src="Images/Apps/1.png" class="app">
+						<img src="Images/Icons/lock.png" class="lock">
 
-								<p>FaceTime</p>
+						<div class="passcode">
+							<h3>Enter Passcode</h3>
+
+							<div class="dots">
+								<div class="dot" id="dot1"></div>
+
+								<div class="dot" id="dot2"></div>
+
+								<div class="dot" id="dot3"></div>
+
+								<div class="dot" id="dot4"></div>
+
+								<div class="dot" id="dot5"></div>
+
+								<div class="dot" id="dot6"></div>
 							</div>
 
-							<div class="appContainer">
-								<img src="Images/Apps/2.png" class="app">
+							<div class="keypad">
+								<button class="key" onclick="addFilledDot()">
+									<div class="num alone">1</div>
+									<div class="letters"></div>
+								</button>
 
-								<p>Calendar</p>
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">2</div>
+									<div class="letters">ABC</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">3</div>
+									<div class="letters">DEF</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">4</div>
+									<div class="letters">GHI</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">5</div>
+									<div class="letters">JKL</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">6</div>
+									<div class="letters">MNO</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">7</div>
+									<div class="letters">PQRS</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">8</div>
+									<div class="letters">TUV</div>
+								</button>
+
+								<button class="key" onclick="addFilledDot()">
+									<div class="num">9</div>
+									<div class="letters">WXYZ</div>
+								</button>
+
+								<button class="key zero" onclick="addFilledDot()">
+									<div class="num">0</div>
+									<div class="letters"></div>
+								</button>
 							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/3.png" class="app">
-
-								<p>Photos</p>
-							</div>
-
-							<div class="appContainer">
-								<a href="camera.html">
-									<img src="Images/Apps/4.png" class="app">
-								</a>
-
-								<p>Camera</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/5.png" class="app">
-
-								<p>Mail</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/6.png" class="app">
-
-								<p>Clock</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/7.png" class="app">
-
-								<p>Maps</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/8.png" class="app">
-
-								<p>Weather</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/9.png" class="app">
-
-								<p>Reminders</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/10.png" class="app">
-
-								<p>Notes</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/11.png" class="app">
-
-								<p>Stocks</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/12.png" class="app">
-
-								<p>News</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/13.png" class="app">
-
-								<p>Books</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/14.png" class="app">
-
-								<p>App Store</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/15.png" class="app">
-
-								<p>Podcasts</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/16.png" class="app">
-
-								<p>TV</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/17.png" class="app">
-
-								<p>Health</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/18.png" class="app">
-
-								<p>Home</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/19.png" class="app">
-
-								<p>Wallet</p>
-							</div>
-
-							<div class="appContainer">
-								<img src="Images/Apps/20.png" class="app">
-
-								<p>Settings</p>
-							</div>
-
 						</div>
 
-						<div class="dots">
-							<div class="dot"></div>
+						<div class="bottom"> 
+							<p>Emergency</p>
 
-							<div class="dot active"></div>
-
-							<div class="dot"></div>
-						</div>
-
-						<div class="dock">
-							<img src="Images/Apps/phone.png" class="app">
-
-							<img src="Images/Apps/safari.png" class="app">
-
-							<img src="Images/Apps/iMessage.png" class="app">
-
-							<img src="Images/Apps/music.png" class="app">
+							<a href="index.html">
+								<p>Cancel</p>
+							</a>
 						</div>
 					</div>
 
@@ -208,9 +143,7 @@
 			<div class="side right">
 				<div class="dash right top"></div>
 
-				<!-- <a href="index.html"> -->
 				<div class="side power" onclick="turnOffLock()"></div>
-				<!-- </a> -->
 
 				<div class="dash right bottom"></div>
 			</div>
@@ -222,80 +155,110 @@
 
 <style>
 
-.iphone.home {
-	background-image: url("Images/Backgrounds/homescreen.jpeg");
+
+.iphone.passcode .inner.passcode {
+	background-color: #191b2c;
+	border-radius: 30px;
 }
 
-.iphone .inner .top .left .time {
-	font-size: 19px;
-}
-
-.iphone .inner .content .icons, .iphone .inner .content .dock {
+.iphone .inner .content .passcode {
 	display: flex;
-	gap: 20px;
-	margin-top: 40px;
-	flex-wrap: wrap;	
-	justify-content: center;
-}
-
-.iphone .inner .content .icons .appContainer {
-	display: flex; 
 	flex-direction: column;
 	align-items: center;
-	gap: 5px;
 }
 
-.iphone .inner .content .icons .appContainer .app, .iphone .inner .content .dock .app {
-	width: 70px;
-	height: 70px;
-	cursor: pointer;
-	animation: appear 1s;
+.iphone .inner .content .passcode h3 {
+	margin-top: 60px;
+	font-size: 25px;
 }
 
-@keyframes appear {
-	0% { transform: scale(1.3); }
-	50% { transform: scale(0.95); }
-	100% { transform: scale(1); }
+.iphone .inner .content .passcode .dots {
+	margin-top: 20px;
+	display: flex;
+	gap: 25px;
 }
 
-.iphone .inner .content .icons .appContainer .app:active, .iphone .inner .content .dock .app:active {
-	filter: brightness(0.7);
+.iphone .inner .content .passcode .dots .dot {
+	width: 15px;
+	height: 15px;
+	border-radius: 50%;
+	border: 1px solid #fff;
+	transition-duration: 0.1s;
 }
 
-.iphone .inner .content .dots {
+.iphone .inner .content .passcode .keypad {
 	display: flex;
 	justify-content: center;
-	align-items: center;
-	gap: 8px;
-	margin-top: 100px;
+	flex-wrap: wrap;
+	gap: 30px;
+	width: 90%;
+	margin-top: 80px;
 }
 
-.iphone .inner .content .dots .dot {
-	width: 8px;
-	height: 8px;
+.iphone .inner .content .passcode .keypad .key {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
 	border-radius: 50%;
-	background-color: #c8c5c569;
+	background-color: #5c5e6c;
+	border: none;
+	width: 80px;
+	height: 80px;
+	color: #fff;
+	margin-top: -15px;
+	cursor: pointer;
+	transition-duration: 0.2s;
+}
+
+.iphone .inner .content .passcode .keypad .key:active {
+	background-color: #999cb4;
+}
+
+.iphone .inner .content .passcode .keypad .key .num {
+	font-size: 35px;
+	font-weight: 300;
+}
+
+.iphone .inner .content .passcode .keypad .key .num.alone {
+	padding-bottom: 10px
+}
+
+.iphone .inner .content .passcode .keypad .key .letters {
+	font-size: 12px;
+	letter-spacing: 3px;
+}
+
+.iphone .inner .content .bottom {
+	margin-top: 100px;
+	display: flex;
+	font-size: 16px;
+	gap: 170px;
+}
+
+.iphone .inner .content .bottom p {
 	cursor: pointer;
 }
 
-.iphone .inner .content .dots .dot.active {
-	background-color: #fff;
+.iphone .inner .content .bottom p:active {	
+	color: #696a75;
 }
 
-.iphone .inner .content .dock {
-	background-color: #c8c5c569;
-	margin-top: 10px;
-	padding: 5px;
-	border-radius: 25px;
-	width: 96%;
-	height: 90px;
-	display: flex;
-	align-items: center;
+
+.iphone.passcode .dash.bottom {
+	top: 64px;
 }
 
-.iphone.home .dash.bottom {
-	top: 17px;
-}
 
 
 </style>
+
+
+
+
+
+
+
+<script>
+
+</script>
