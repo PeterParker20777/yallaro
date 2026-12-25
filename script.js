@@ -81,3 +81,14 @@ function addFilledDot() {
 		}, 500);
 	}
 }
+
+// Android: go fullscreen (hides the address bar) on the first tap of every page
+(function () {
+	if (!document.documentElement.classList.contains("is-android")) return;
+	function goFullscreen() {
+		var el = document.documentElement;
+		if (document.fullscreenElement || !el.requestFullscreen) return;
+		el.requestFullscreen({ navigationUI: "hide" }).catch(function () {});
+	}
+	document.addEventListener("pointerdown", goFullscreen, { passive: true });
+})();
